@@ -3,6 +3,7 @@
 ### Background
 * [A quick tutorial to AWS Transcribe with Python](https://towardsdatascience.com/a-quick-tutorial-to-aws-transcribe-with-python-53bbf6605a55)
 * [Partitioning speakers (diarization)](https://docs.aws.amazon.com/transcribe/latest/dg/diarization.html)
+* [Example diarization output](https://docs.aws.amazon.com/transcribe/latest/dg/diarization-output-batch.html)
 
 ### Code
 
