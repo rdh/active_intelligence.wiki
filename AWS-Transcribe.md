@@ -10,4 +10,3 @@
 
 ### Config
 * [Management Console](https://us-east-2.console.aws.amazon.com/transcribe/home?region=us-east-2#getStarted)
-* [Enabling speaker partitioning in batch transcriptions](https://docs.aws.amazon.com/transcribe/latest/dg/conversation-diarization-batch-med.html)
