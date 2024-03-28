@@ -2,7 +2,6 @@
 
 ### Background
 * [Partitioning speakers (diarization)](https://docs.aws.amazon.com/transcribe/latest/dg/diarization.html)
-* []()
 
 ### Code
 
