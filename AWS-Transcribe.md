@@ -40,9 +40,8 @@ aws_diarization: &aws_diarization
 
 #### Code
 ```
-path = 'spec/data/audio/ebn.wav'
+path = 'spec/data/audio/podcast/06_roger_penrose.mp3'
 adapter = ActiveIntelligence::ASR::Config.new.adapter(:aws_diarization)
-json = adapter.transcribe(path, raw: true)
-File.write('spec/dummy/tmp/diarization.json', JSON.pretty_generate(json))
+transcript = adapter.diarize(path, raw: true)
 ```
 
